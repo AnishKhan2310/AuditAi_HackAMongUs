@@ -1,0 +1,26 @@
+PYTHON PROGRAMMING NOTES
+
+Python is a high-level programming language known for its readability and simplicity.
+
+Important Python features:
+- Dynamic typing
+- Automatic memory management
+- Large standard library
+- Cross-platform compatibility
+
+Common data structures in Python include:
+- Lists
+- Tuples
+- Dictionaries
+- Sets
+
+Python supports multiple programming paradigms including:
+- Object-Oriented Programming
+- Functional Programming
+- Procedural Programming
+
+Popular Python libraries include:
+- NumPy for numerical computing
+- Pandas for data analysis
+- Matplotlib for visualization
+- TensorFlow and PyTorch for machine learning

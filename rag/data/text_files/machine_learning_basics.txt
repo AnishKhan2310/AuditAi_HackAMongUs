@@ -1,0 +1,16 @@
+INTRODUCTION TO MACHINE LEARNING
+
+Machine Learning is a field of artificial intelligence that focuses on algorithms that can learn patterns from data.
+
+There are three main categories of machine learning:
+
+1. Supervised Learning
+Supervised learning uses labeled datasets. The algorithm learns a mapping from input variables to output labels. Examples include linear regression, logistic regression, decision trees, and neural networks.
+
+2. Unsupervised Learning
+Unsupervised learning works with unlabeled data. The goal is to find patterns or structure in the data. Common techniques include clustering and dimensionality reduction.
+
+3. Reinforcement Learning
+Reinforcement learning involves an agent that learns to make decisions by interacting with an environment and receiving rewards or penalties.
+
+Deep Learning is a subset of machine learning that uses neural networks with multiple layers. These networks are capable of learning complex representations of data.
